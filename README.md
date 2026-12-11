@@ -1,32 +1,25 @@
-# 生活工具箱
+# 我的效率工具箱
 
-个人生活小工具合集，纯静态网页，部署在 GitHub Pages，可在 iPhone 上“添加到主屏幕”当 App 用。
+个人生活与效率小工具的总目录。每个工具的代码在它自己的仓库里，这里只做索引，按“在哪用”分三类。找工具时按 `Ctrl+F`（Mac 上是 `Cmd+F`）搜名字或用途。
 
-网页地址：https://yyhg707.github.io/life-tools/
+## 电脑、手机都能用
 
-## 装到 iPhone
+| 工具 | 用途 | 怎么打开 | 仓库 |
+| --- | --- | --- | --- |
+| 英语精听 | 上传英文文档，自动拆成单句逐句精听，记录听懂遍数，用错题本二刷 | 浏览器打开 [网页](https://yyhg707.github.io/english-listening/)；iPhone 上用 Safari 打开后点“分享 → 添加到主屏幕” | [english-listening](https://github.com/yyhg707/english-listening) |
+| 四象限待办 | 按“重要 × 紧急”把待办分到四个格子里，拖动换格 | 电脑：Windows 安装包在 [Releases](https://github.com/yyhg707/quadrant-todo/releases/latest)，Mac 用源码构建；手机：网页版还没发布 | [quadrant-todo](https://github.com/yyhg707/quadrant-todo) |
 
-1. 用 Safari 打开上面的地址。
-2. 点底部“分享”按钮，选“添加到主屏幕”。
-3. 之后从桌面图标打开，全屏运行，没网时也能打开上次加载过的页面。
+## 只在电脑上用
 
-单个工具也可以这样单独加到主屏幕。
+| 工具 | 用途 | 怎么打开 | 仓库 |
+| --- | --- | --- | --- |
+| 翻页时钟 | Fliqlo 风格的全屏翻页时钟，固定显示北京时间，全屏时不挡通知 | Mac / Windows 安装包在 [Releases](https://github.com/yyhg707/flip-clock/releases/latest)，也可以用浏览器打开 [网页](https://yyhg707.github.io/flip-clock/) | [flip-clock](https://github.com/yyhg707/flip-clock) |
+| 迷你翻译 | 悬浮在屏幕上的中英互译小窗，能听发音 | Mac 用源码构建；Windows 版在仓库 Actions 里下载 | [mini-translator](https://github.com/yyhg707/mini-translator) |
 
-## 目录
+## 只在手机上用
 
-```
-index.html            首页（工具列表）
-shared/base.css       公共样式
-tools/<工具名>/        每个工具一个目录，入口是 index.html
-icons/                主屏幕图标
-manifest.webmanifest  “添加到主屏幕”的配置
-sw.js                 离线缓存
-```
+暂无。
 
 ## 加一个新工具
 
-1. 新建 `tools/<工具名>/index.html`，引用 `../../shared/base.css`。
-2. 在首页 `index.html` 的 `TOOLS` 列表里加一行。
-3. 推送到 `main`，一两分钟后网页自动更新。
-
-数据默认存在手机浏览器本地（localStorage），不上传。
+新工具建好仓库后，在上面对应分类的表格里加一行：名字、用途、怎么打开、仓库链接。
