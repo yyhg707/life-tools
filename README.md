@@ -20,7 +20,7 @@
 
 | 工具 | 用途 | 怎么打开 | 仓库 |
 | --- | --- | --- | --- |
-| 小仓库 | 手机上的小工具合集：机会截止日期管理器、礼物库（想去地图即将上线） | iPhone 上用 Safari 打开 [网页](https://yyhg707.github.io/pocket-box/)，点“分享 → 添加到主屏幕” | [pocket-box](https://github.com/yyhg707/pocket-box) |
+| 小仓库 | 手机上的小工具合集：机会截止日期管理器、想去地图、礼物库 | iPhone 上用 Safari 打开 [网页](https://yyhg707.github.io/pocket-box/)，点“分享 → 添加到主屏幕” | [pocket-box](https://github.com/yyhg707/pocket-box) |
 
 ## 加一个新工具
 
